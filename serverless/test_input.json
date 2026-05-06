@@ -1,0 +1,7 @@
+{
+  "input": {
+    "fn": "tst",
+    "ints": [1, 2, 3, 4],
+    "allow_cpu": true
+  }
+}
